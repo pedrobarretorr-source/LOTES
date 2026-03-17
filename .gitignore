@@ -1,0 +1,9 @@
+# PDF templates (não subir para o repositório)
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
